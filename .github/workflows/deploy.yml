@@ -36,7 +36,7 @@ jobs:
       - name: Build Portfolio
         run: npm run build
 
-            - name: Setup GitHub Pages
+      - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
