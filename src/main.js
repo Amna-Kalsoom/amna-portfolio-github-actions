@@ -119,4 +119,3 @@ document.querySelector('#app').innerHTML = `
     <p>© 2026 Amna Kalsoom. All Rights Reserved.</p>
   </footer>
 `
-this is an intentional error;
